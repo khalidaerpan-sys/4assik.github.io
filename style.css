@@ -1,0 +1,142 @@
+/* ===== Общие стили ===== */
+body {
+  background-color: #0d0d0d;
+  color: #fff;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Навигация ===== */
+.navbar {
+  box-shadow: 0 2px 5px rgba(255, 0, 0, 0.4);
+}
+
+/* Логотип как кнопка */
+.navbar-brand {
+  border: 2px solid #ff0000;
+  padding: 6px 14px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background-color: transparent;
+}
+
+.navbar-brand:hover {
+  background-color: #ff0000;
+  color: #fff !important;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+}
+
+.navbar-brand.active {
+  background-color: #ff0000;
+  color: #fff !important;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.6);
+}
+
+/* Ссылки меню */
+.nav-link {
+  color: #ccc !important;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ff0000 !important;
+  transform: scale(1.05);
+}
+
+.nav-link.active {
+  color: #ff0000 !important;
+  font-weight: bold;
+}
+
+/* ===== Главный блок (Hero Section) ===== */
+.hero {
+  height: 100vh;
+  background: linear-gradient(to bottom right, #000, #1a0000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* ===== Контент ===== */
+.content {
+  padding-top: 100px;
+  padding-bottom: 60px;
+}
+
+/* ===== Боксы и карточки ===== */
+.box {
+  background-color: #1a1a1a;
+  border: 1px solid #ff0000;
+  text-align: center;
+  padding: 50px 0;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.box:hover {
+  background-color: #ff0000;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* ===== Галерея (task2) ===== */
+img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #1a1a1a;
+  color: #ccc;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+  border-top: 1px solid #ff0000;
+}
+
+/* ===== Медиа-запросы для адаптива ===== */
+
+/* Мобильные устройства */
+@media (max-width: 576px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .box {
+    padding: 30px 0;
+  }
+}
+
+/* Планшеты */
+@media (min-width: 577px) and (max-width: 992px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+  }
+}
+
+main {
+  flex: 1; /* растягивает контент, чтобы footer оставался внизу */
+}
+footer {
+  background-color: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: auto; /* прижимает футер к низу */
+  border-top: 2px solid #dc3545; /* красная линия сверху */
+}
